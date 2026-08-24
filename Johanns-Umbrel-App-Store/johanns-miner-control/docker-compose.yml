@@ -1,0 +1,22 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: johanns-miner-control_server_1
+      APP_PORT: 8787
+
+  server:
+    image: node:22-alpine
+    user: "1000:1000"
+    init: true
+    restart: on-failure
+    working_dir: /app
+    command: ["sh", "-c", "mkdir -p /data && test -f /data/config.json || cp /app/config.example.json /data/config.json; exec node server.mjs"]
+    environment:
+      CONFIG_PATH: /data/config.json
+    volumes:
+      - ${APP_DATA_DIR}/server.mjs:/app/server.mjs:ro
+      - ${APP_DATA_DIR}/public:/app/public:ro
+      - ${APP_DATA_DIR}/config.example.json:/app/config.example.json:ro
+      - ${APP_DATA_DIR}/data:/data

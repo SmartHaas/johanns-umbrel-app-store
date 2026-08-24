@@ -1,0 +1,26 @@
+manifestVersion: 1
+id: johanns-miner-control
+name: Miner Control
+tagline: Miner, PV-Leistung und Verbrauch zentral steuern
+icon: https://raw.githubusercontent.com/SmartHaas/johanns-umbrel-app-store/main/johanns-miner-control/icon.svg
+category: Bitcoin
+version: "0.1.0"
+port: 8787
+description: >-
+  Johanns private Mining-Zentrale für Antminer S19/S19j Pro, Avalon Q,
+  21energy Ofen 2 und weitere Miner. Zeigt Hashrate, Verbrauch, Temperatur,
+  PV-Überschuss und Batteriestand. Unterstützt Start/Stopp sowie sichere
+  Watt- und Hashrate-Zielwerte über Home Assistant und die jeweilige Firmware.
+developer: Johann
+website: https://johanns-miner-control.cryptopunk1710.chatgpt.site
+submitter: Johann
+submission: https://github.com/SmartHaas/johanns-umbrel-app-store
+repo: https://github.com/SmartHaas/johanns-umbrel-app-store
+support: https://github.com/SmartHaas/johanns-umbrel-app-store/issues
+gallery: []
+releaseNotes: >-
+  Erste Umbrel-Version mit mobilem Dashboard, Minersteuerung und PV-Integration.
+dependencies: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
