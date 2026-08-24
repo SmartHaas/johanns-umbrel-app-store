@@ -1,0 +1,14 @@
+{
+  "homeAssistant": {
+    "url": "http://HOME-ASSISTANT-IP:8123",
+    "token": "LONG_LIVED_ACCESS_TOKEN",
+    "pvEntity": "sensor.deye_pv_power",
+    "batteryEntity": "sensor.deye_battery_soc",
+    "gridEntity": "sensor.deye_grid_power"
+  },
+  "miners": [
+    {"id":"s19-1","name":"S19 Werkstatt 1","model":"Antminer S19","ip":"192.168.178.101","switchEntity":"switch.s19_werkstatt_1","watts":2950,"hashrate":95,"powerControl":{"minWatts":1800,"maxWatts":3250,"referenceWatts":2950,"haScript":"script.s19_1_set_power"},"profiles":{"eco":{"watts":2200,"haScript":"script.s19_1_eco"},"balanced":{"watts":2950,"haScript":"script.s19_1_balanced"},"max":{"watts":3250,"haScript":"script.s19_1_max"}}},
+    {"id":"avalon-q","name":"Avalon Q","model":"Canaan Avalon Q","ip":"192.168.178.106","switchEntity":"switch.avalon_q","watts":1670,"hashrate":90,"powerControl":{"minWatts":1000,"maxWatts":1900,"referenceWatts":1670,"haScript":"script.avalon_q_set_power"},"profiles":{"leise":{"watts":1200,"haScript":"script.avalon_q_leise"},"eco":{"watts":1670,"haScript":"script.avalon_q_eco"},"max":{"watts":1900,"haScript":"script.avalon_q_max"}}}
+  ],
+  "automation": {"enabled":false,"startSurplusWatts":3200,"stopImportWatts":500,"minBatteryPercent":55,"delaySeconds":180}
+}
